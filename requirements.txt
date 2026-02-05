@@ -1,0 +1,5 @@
+# PostgreSQL adapter with replication support
+psycopg2-binary>=2.9.9
+
+# Environment variables management
+python-dotenv>=1.0.0
